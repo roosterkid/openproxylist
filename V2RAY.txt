@@ -1,4 +1,4 @@
-V2Ray Proxy list updated at 2026-12-02 17:00:01 GMT+7
+V2Ray Proxy list updated at 2026-12-02 18:00:02 GMT+7
 Website=https://openproxylist.com
 
 Support us:
@@ -35,7 +35,6 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇮🇹 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:19999#🇮🇹[openproxylist.com] ss-IT 76ms IT [EUROPEAN-LEASE1]
 🇮🇹 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#🇮🇹[openproxylist.com] ss-IT 76ms IT [EUROPEAN-LEASE1]
 🇳🇱 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyOVpaWFZhMzR4N3NDNDh3OUZLUTU0VUtIaUpKR1RWZ0tGcHBCUmd2aUxyVkNBWVZWeUtaZEQzb2JicGpDeWszMVY1YjJHMmQ3eHpxbWFQQkZkY2hlQ1ZCOVVRNFpnaEY=@156.67.120.205:51628#🇳🇱[openproxylist.com] ss-NL 100ms NL [ColoCenter b.v.]
-🇺🇸 vmess://eyJhZGQiOiIxNzIuMTExLjM2LjEyNiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjhbb3BlbnByb3h5bGlzdC5jb21dIHZtZXNzLVVTIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9 100ms US [GTHost]
 🇨🇭 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.127:19999#🇨🇭[openproxylist.com] ss-CH 101ms CH [GTHost]
 🇫🇷 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.162.152.22:19999#🏳[openproxylist.com] ss- 64ms FR []
 🇬🇧 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.201.129:19999#🇬🇧[openproxylist.com] ss-GB 80ms GB [OVH SAS]
@@ -102,7 +101,7 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇯🇵 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@149.22.87.204:443#🇯🇵[openproxylist.com] ss-JP 35ms JP [Datacamp Limited]
 🇨🇦 vless://3b01a777-55e7-49f6-8637-d94ee69607c6@kozel.cc.cd:443?sni=kozel.cc.cd&type=ws&host=kozel.cc.cd&path=/118.151.222.66=17317fp=chrome&security=tls#🇸🇬[openproxylist.com] vless-SG 12ms CA [Cloudflare, Inc.]
 🇨🇦 vless://3b01a777-55e7-49f6-8637-d94ee69607c6@kozel.cc.cd:443?sni=kozel.cc.cd&type=ws&host=kozel.cc.cd&path=/118.151.222.66=17317fp=chrome&security=tls#🇸🇬[openproxylist.com] vless-SG 13ms CA [Cloudflare, Inc.]
-🇺🇸 vless://3b01a777-55e7-49f6-8637-d94ee69607c6@kozel.cc.cd:443?sni=kozel.cc.cd&type=ws&host=kozel.cc.cd&path=/118.151.222.66=17317fp=chrome&security=tls#🇸🇬[openproxylist.com] vless-SG 9ms US [Cloudflare, Inc.]
+🇺🇸 vless://3b01a777-55e7-49f6-8637-d94ee69607c6@kozel.cc.cd:443?sni=kozel.cc.cd&type=ws&host=kozel.cc.cd&path=/118.151.222.66=17317fp=chrome&security=tls#🇸🇬[openproxylist.com] vless-SG 10ms US [Cloudflare, Inc.]
 🇯🇵 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@149.22.87.240:443#🇯🇵[openproxylist.com] ss-JP 31ms JP [Datacamp Limited]
 🇯🇵 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@149.22.87.241:443#🇯🇵[openproxylist.com] ss-JP 35ms JP [Datacamp Limited]
 🇬🇧 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#🇬🇧[openproxylist.com] ss-GB 79ms GB [M247 Europe SRL]
