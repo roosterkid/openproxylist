@@ -1,11 +1,10 @@
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@153.56.231.249:443?security=reality&type=tcp&packetEncoding=xudp&sni=3dbd67t.pl11.hopnode.icu&fp=firefox&flow=xtls-rprx-vision&sid=9f1abc4b96082001&pbk=wwVrEZWBjd1HI6jMSvDa2yjJY73ri56UaPFMRZMw6nc&encryption=none#🏳[openproxylist.com] vless-
 vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?sni=d18hybc8il36ui.cloudfront.net&type=ws&host=d18hybc8il36ui.cloudfront.net&path=/zaya#🇹🇭[openproxylist.com] vless-TH
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=qq&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#🇫🇷[openproxylist.com] vless-FR
+vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=qq&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&sid=7f1e29593aa94ad1&type=tcp&headerType=none#🇫🇷[openproxylist.com] vless-FR
 vless://47525ee4-b128-444a-bcc6-95917b5e2053@cdn.crackerbinam.org:2083?&security=tls&fp=chrome&alpn=http%2F1.1&sni=cdn.crackerbinam.org&type=ws&headerType=none&host=cdn.crackerbinam.org&path=%2Fconnect-a7b2#🇺🇸[openproxylist.com] vless-US
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn2.plumstatic.com:443?&security=tls&fp=chrome&sni=cdn2.plumstatic.com&type=ws&headerType=none&host=cdn2.plumstatic.com&path=%2Fws#🏳[openproxylist.com] vless-
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp#🇩🇪[openproxylist.com] trojan-DE
 vless://a5ab68e6-705d-4df6-af68-a6968d11f0bb@179.254.166.7:443?sni=slotsecondary.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=chrome&security=tls#🇩🇪[openproxylist.com] vless-DE
-vless://eafa9bd1-1cad-4815-9cdf-6a44b30f18d6@199.102.217.41:443?&security=tls&fp=chrome&sni=www.microsoft.com&type=tcp&headerType=none&path=%2F#🇺🇸[openproxylist.com] vless-US
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@94.159.98.82:2053?flow=xtls-rprx-vision&fp=chrome&security=tls#🏳[openproxylist.com] vless-
 vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?sni=rankbackoff.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=firefox&security=tls#🏳[openproxylist.com] vless-
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.149.216:443#🇩🇪[openproxylist.com] ss-DE
@@ -15,6 +14,7 @@ vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn.plumstatic.com:443?&security=tl
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@185.125.50.21:2053?sni=185.125.50.21&flow=xtls-rprx-vision&fp=firefox&security=tls#🇩🇪[openproxylist.com] vless-DE
 vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?#🇩🇪[openproxylist.com] vless-DE
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppam9Vd2Zkbmt6N21YNHBXZGtTcG1FaXhUWkN0MlRSbTFKRHI0QlNhQkFXa0x4WUdvWEJIWGFkRktZNUQ1WmZvVlR3cXN4NDZqQ21FVURuUVVpekpEWXJNN0I1YW5obnU=@23.230.52.119:42878#🏳[openproxylist.com] ss-
+vmess://eyJhZGQiOiIyMy4xNTAuMTUyLjY1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4W29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1VUyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#🇮🇹[openproxylist.com] ss-IT
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#🇮🇹[openproxylist.com] ss-IT
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#🇮🇹[openproxylist.com] ss-IT
