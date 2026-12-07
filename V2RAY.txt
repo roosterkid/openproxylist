@@ -1,4 +1,4 @@
-V2Ray Proxy list updated at 2026-12-07 22:00:02 GMT+7
+V2Ray Proxy list updated at 2026-12-07 23:00:01 GMT+7
 Website=https://openproxylist.com
 
 Support us:
@@ -10,7 +10,7 @@ https://buymeacoffee.com/roosterkid
 
 Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 
-🇩🇪 vless://4201786b-d99b-4147-a5f0-20d47acddb81@13.141.36.63:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=4935e4t.de25.h1clayd.click&fp=firefox&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&sid=6976d670818644cc&type=tcp&headerType=none&host=4935e4t.de25.h1clayd.click&path=%2F#🇩🇪[openproxylist.com] vless-DE 100ms DE [Paul Sagov]
+🇩🇪 vless://4201786b-d99b-4147-a5f0-20d47acddb81@13.141.36.63:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=4935e4t.de25.h1clayd.click&fp=firefox&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&sid=6976d670818644cc&type=tcp&headerType=none&host=4935e4t.de25.h1clayd.click&path=%2F#🇩🇪[openproxylist.com] vless-DE 97ms DE [Paul Sagov]
 🇩🇪 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&security=tls&sni=hk.catxstar.com#🇩🇪[openproxylist.com] trojan-DE 86ms DE [Catixs Ltd]
 🇩🇪 vless://a5ab68e6-705d-4df6-af68-a6968d11f0bb@179.254.166.7:443?sni=slotsecondary.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=chrome&security=tls#🇩🇪[openproxylist.com] vless-DE 101ms DE [Senko Digital LLC]
 🇺🇸 vless://eafa9bd1-1cad-4815-9cdf-6a44b30f18d6@199.102.217.41:443?sni=www.microsoft.com&fp=chrome&security=tls#🇺🇸[openproxylist.com] vless-US 100ms US [Zenixcloud Inc]
