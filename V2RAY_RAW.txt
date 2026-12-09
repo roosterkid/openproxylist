@@ -16,8 +16,8 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#🏳[openproxylist.com] ss-
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@185.125.50.21:2053?sni=185.125.50.21&flow=xtls-rprx-vision&fp=firefox&security=tls#🇩🇪[openproxylist.com] vless-DE
 vless://c29d39bd-92a4-45db-bb61-56013998617c@104.18.109.147:2052?type=ws&host=www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com&path=/Telegram-XV2ry2?ed=2048#🇸🇬[openproxylist.com] vless-SG
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.149.88:443#🇩🇪[openproxylist.com] ss-DE
+vless://13a35482-25e7-4939-831f-4fb3b70c493a@172.67.76.35:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=jghj-4yv.pages.dev&type=ws&headerType=none&host=jghj-4yv.pages.dev&path=%2Fredirect.html%2Fproxyip%3DProxyIP.US.CMLiussss.net#🇸🇬[openproxylist.com] vless-SG
 ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:40647#🇫🇮[openproxylist.com] ss-FI
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@104.19.202.211:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-i1pg99.pages.dev&type=ws&headerType=none&host=senflarelink-node-i1pg99.pages.dev&path=%2F#🏳[openproxylist.com] vless-
 vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?#🇩🇪[openproxylist.com] vless-DE
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppam9Vd2Zkbmt6N21YNHBXZGtTcG1FaXhUWkN0MlRSbTFKRHI0QlNhQkFXa0x4WUdvWEJIWGFkRktZNUQ1WmZvVlR3cXN4NDZqQ21FVURuUVVpekpEWXJNN0I1YW5obnU=@23.230.52.119:42878#🇺🇸[openproxylist.com] ss-US
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#🇮🇹[openproxylist.com] ss-IT
@@ -66,7 +66,6 @@ vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999#🇮🇹[openproxylist.com] ss-IT
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.110.60.9:19999#🇦🇹[openproxylist.com] ss-AT
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOY0FYYzBVWkk2eVFKRTFwOFFtT3Y4@57.129.113.16:8388#🇩🇪[openproxylist.com] ss-DE
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.229:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=yahoo.com&fp=ios&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&type=tcp&headerType=none#🇺🇸[openproxylist.com] vless-US
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#🇳🇱[openproxylist.com] ss-NL
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#🇲🇾[openproxylist.com] trojan-MY
 vless://c08f0056-7a6d-4931-813b-aaa3cdd00aed@node-uk.connectsuite.org:8443?sni=node-uk.connectsuite.org&security=tls#🇬🇧[openproxylist.com] vless-GB
@@ -82,13 +81,10 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A=@108.181.121.170:443#🏳[o
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@178.83.185.156:8080#🇳🇱[openproxylist.com] ss-NL
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#🇿🇦[openproxylist.com] ss-ZA
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYc3k4T3g0eU9WM3hMbHB4dGp6czNY@102.133.165.160:16233#🇿🇦[openproxylist.com] ss-ZA
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@104.17.190.232:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-k0dvhn.pages.dev&type=ws&headerType=none&host=senflarelink-node-k0dvhn.pages.dev&path=%2F#🇸🇬[openproxylist.com] vless-SG
 vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?sni=ov-france1.09vpn.com&type=ws&host=ov-france1.09vpn.com&path=/vless/#🇫🇷[openproxylist.com] vless-FR
 ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@213.202.208.199:7001#🏳[openproxylist.com] ss-
 ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@94.156.250.148:7001#🏳[openproxylist.com] ss-
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@8.6.112.86:8080?&type=ws&headerType=none&host=free.nadun.store&path=%2F#🏳[openproxylist.com] vless-
 vless://13a35482-25e7-4939-831f-4fb3b70c493a@172.66.129.65:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=jghj-4yv.pages.dev&type=ws&headerType=none&host=jghj-4yv.pages.dev&path=%2Fdocuments%2Fsort%2Fproxyip%3DProxyIP.US.CMLiussss.net#🇸🇬[openproxylist.com] vless-SG
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@162.159.129.239:443?sni=senflarelink-node-71i.pages.dev&type=ws&host=senflarelink-node-71i.pages.dev&path=/fp=chrome&security=tls#🇸🇬[openproxylist.com] vless-SG
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.37.228:8080?type=ws&host=free.nadun.store&path=/#🇱🇰[openproxylist.com] vless-LK
 vless://3e06b1db-2efb-446e-ba2d-68850dfd2f9d@104.26.13.31:8080?sni=ip.sb&type=ws&host=bdfba-cool-tree-b580.v8fz4kbv.workers.dev&path=/#🇸🇬[openproxylist.com] vless-SG
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#🇬🇧[openproxylist.com] ss-GB
@@ -96,5 +92,5 @@ ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443#🇬🇧[openproxylist.
 vless://7d90f043-ed7f-40c9-ac2f-352987904958@57.129.41.216:80?type=ws&host=ov-germany1.09vpn.com&path=/vless/#🇩🇪[openproxylist.com] vless-DE
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.183.65:443#🏳[openproxylist.com] ss-
 vless://13a35482-25e7-4939-831f-4fb3b70c493a@162.159.158.225:2083?&security=tls&fp=chrome&packet-encoding=xudp&sni=jghj-4yv.pages.dev&type=ws&headerType=none&host=jghj-4yv.pages.dev&path=%2Fseason%2Fgame%2Fproxyip%3DProxyIP.US.CMLiussss.net#🇸🇬[openproxylist.com] vless-SG
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@104.19.202.211:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-i1pg99.pages.dev&type=ws&headerType=none&host=senflarelink-node-i1pg99.pages.dev&path=%2F#🇸🇬[openproxylist.com] vless-SG
+vless://13a35482-25e7-4939-831f-4fb3b70c493a@104.18.41.157:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=jghj-4yv.pages.dev&type=ws&headerType=none&host=jghj-4yv.pages.dev&path=%2Fnovels%2Fstars%2Fstar%2Fproxyip%3DProxyIP.US.CMLiussss.net#🇸🇬[openproxylist.com] vless-SG
 trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#🇸🇬[openproxylist.com] trojan-SG
