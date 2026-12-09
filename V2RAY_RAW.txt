@@ -1,6 +1,4 @@
 vless://31bb50c4-06cf-43f0-a599-71cc3e76dc10@31.77.131.6:443?&security=tls&fp=firefox&alpn=http%2F1.1&sni=nl6.mmgse.dynv6.net&type=ws&headerType=none&host=nl6.mmgse.dynv6.net&path=%2Fe7b3f2a1#🇳🇱[openproxylist.com] vless-NL
-vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@172.64.229.177:2083?&security=tls&fp=chrome&sni=1-5l3.pages.dev&type=ws&headerType=none&host=1-5l3.pages.dev&path=%2F#🇸🇬[openproxylist.com] vless-SG
-vless://cc9cf2b7-f1b8-4c0e-828d-bc27b70d2238@38.55.158.126:443?sni=www.microsoft.com&alpn=h2%2Chttp/1.1&flow=xtls-rprx-vision&fp=chrome&security=tls#🇺🇸[openproxylist.com] vless-US
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?sni=static-7wpa.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#🇷🇸[openproxylist.com] vless-RS
 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwW29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1ISyIsImFkZCI6IjA6MDowOjA6MDpmZmZmOjhkMGI6OTU2MSIsInBvcnQiOjY2NiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsInRscyI6IiIsImlkIjoicm9vdGZhY2UiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJwYXRoIjoiXC90Z0Byb290ZmFjZSJ9
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#🇭🇷[openproxylist.com] vless-HR
@@ -15,8 +13,6 @@ vless://fbe22815-0718-4eae-816f-e91c67d15b54@94.159.98.82:2053?flow=xtls-rprx-vi
 vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?sni=rankbackoff.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=firefox&security=tls#🏳[openproxylist.com] vless-
 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4W29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1VUyIsImFkZCI6IjE3Mi4yMzYuMjUyLjE2MiIsInBvcnQiOjQ0MywiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6IiIsImlkIjoiYTdlMjY1NDUtMGZiOC00ZDUwLTk0YmMtMzc0MGQ1N2EzM2U4Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#🏳[openproxylist.com] ss-
-ss://YWVzLTI1Ni1nY206cXBvd2lfdmlwX3R1bm5lbF8yMDI2X3NlY3VyZQ==@211.233.33.228:8388#🇰🇷[openproxylist.com] ss-KR
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.149.216:443#🏳[openproxylist.com] ss-
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@185.125.50.21:2053?sni=185.125.50.21&flow=xtls-rprx-vision&fp=firefox&security=tls#🇩🇪[openproxylist.com] vless-DE
 vless://c29d39bd-92a4-45db-bb61-56013998617c@104.18.109.147:2052?type=ws&host=www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com&path=/Telegram-XV2ry2?ed=2048#🇸🇬[openproxylist.com] vless-SG
 vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@104.17.190.232:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-k0dvhn.pages.dev&type=ws&headerType=none&host=senflarelink-node-k0dvhn.pages.dev&path=%2F#🇸🇬[openproxylist.com] vless-SG
@@ -74,8 +70,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOY0FYYzBVWkk2eVFKRTFwOFFtT3Y4@57.129.113.16:8388#🇩🇪[openproxylist.com] ss-DE
 vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.229:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=yahoo.com&fp=ios&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&type=tcp&headerType=none#🇺🇸[openproxylist.com] vless-US
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#🇳🇱[openproxylist.com] ss-NL
-ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.141.125:445#🇨🇦[openproxylist.com] ss-CA
-ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#🇨🇦[openproxylist.com] ss-CA
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#🇲🇾[openproxylist.com] trojan-MY
 vless://c08f0056-7a6d-4931-813b-aaa3cdd00aed@node-uk.connectsuite.org:8443?sni=node-uk.connectsuite.org&security=tls#🇬🇧[openproxylist.com] vless-GB
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#🇳🇱[openproxylist.com] ss-NL
@@ -100,12 +94,9 @@ vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.17.149.242:2053?&security=tls&f
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.37.228:8080?type=ws&host=free.nadun.store&path=/#🇱🇰[openproxylist.com] vless-LK
 vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.19.168.19:2096?&security=tls&fp=chrome&sni=1-5l3.pages.dev&type=ws&headerType=none&host=1-5l3.pages.dev&path=%2F#🇸🇬[openproxylist.com] vless-SG
 vless://3e06b1db-2efb-446e-ba2d-68850dfd2f9d@104.26.13.31:8080?sni=ip.sb&type=ws&host=bdfba-cool-tree-b580.v8fz4kbv.workers.dev&path=/#🇸🇬[openproxylist.com] vless-SG
-vless://3e06b1db-2efb-446e-ba2d-68850dfd2f9d@104.26.13.31:8080?sni=ip.sb&type=ws&host=bdfba-cool-tree-b580.v8fz4kbv.workers.dev&path=/#🇸🇬[openproxylist.com] vless-SG
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#🇬🇧[openproxylist.com] ss-GB
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443#🇬🇧[openproxylist.com] ss-GB
 vless://7d90f043-ed7f-40c9-ac2f-352987904958@57.129.41.216:80?type=ws&host=ov-germany1.09vpn.com&path=/vless/#🇩🇪[openproxylist.com] vless-DE
-vless://c29d39bd-92a4-45db-bb61-56013998617c@104.18.109.147:2052?type=ws&host=www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com&path=/Telegram-XV2ry2?ed=2048#🇸🇬[openproxylist.com] vless-SG
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.183.65:443#🏳[openproxylist.com] ss-
 vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@104.19.202.211:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-i1pg99.pages.dev&type=ws&headerType=none&host=senflarelink-node-i1pg99.pages.dev&path=%2F#🇸🇬[openproxylist.com] vless-SG
-vless://989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf@www.gov.se:8080?sni=www.gov.se&type=ws&host=sdf23g-billowing-moon-348e.mzm468gc.workers.dev&path=/#🏳[openproxylist.com] vless-
 trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#🇸🇬[openproxylist.com] trojan-SG
