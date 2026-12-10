@@ -1,4 +1,4 @@
-SOCKS5 Proxy list updated at 2026-12-10 07:00:01 GMT+7
+SOCKS5 Proxy list updated at 2026-12-10 08:00:02 GMT+7
 Website=https://openproxylist.com
 
 Support us:
@@ -12,6 +12,8 @@ Fromat: CountryFlag IP:PORT ResponseTime CountryCode [ISP]
 
 🇧🇬 31.211.142.115:8192 168ms BG [5KOM]
 🇺🇦 185.151.86.121:3699 194ms UA [Omega Telecom]
+🇵🇸 93.184.8.22:1080 278ms PS [BNET network]
 🇻🇳 113.176.118.150:1080 91ms VN [VNPT]
+🇿🇦 102.36.127.249:1080 601ms ZA [Clear Access (Pty) Ltd]
 🇩🇪 51.195.102.120:10084 149ms DE [OVH SAS]
 🇻🇳 113.160.188.21:1080 543ms VN [VietNam Post and Telecom Corporation]
