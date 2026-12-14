@@ -1,5 +1,4 @@
 vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=qq&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&sid=7f1e29593aa94ad1&type=tcp&headerType=none#🇮🇪[openproxylist.com] vless-IE
-vless://2bc12f3e-bfa4-44f5-819c-dffb0c678400@104.252.89.227:29498?&type=tcp&headerType=none&path=%2F#🏳[openproxylist.com] vless-
 vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&sid=3694f3a8e358a29d&type=tcp&headerType=none#🇸🇬[openproxylist.com] vless-SG
 vless://6f68a935-9741-4c8a-a776-7552b5c44382@154.36.144.92:29935?#🏳[openproxylist.com] vless-
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuODdjTTBMdjdZM1Q=@66.163.117.245:443#🇬🇧[openproxylist.com] ss-GB
@@ -35,6 +34,7 @@ vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?#🇬🇧[openp
 vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?security=none&type=ws&path=%2Fzaya&host=d18hybc8il36ui.cloudfront.net&packetEncoding=xudp&sni=aisplay.ais.co.th#🏳[openproxylist.com] vless-
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#🇩🇪[openproxylist.com] trojan-DE
 vless://a5ab68e6-705d-4df6-af68-a6968d11f0bb@179.254.166.7:443?sni=slotsecondary.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=chrome&security=tls#🇩🇪[openproxylist.com] vless-DE
+vless://eafa9bd1-1cad-4815-9cdf-6a44b30f18d6@199.102.217.41:443?&security=tls&fp=chrome&sni=www.microsoft.com&type=tcp&headerType=none&path=%2F#🇺🇸[openproxylist.com] vless-US
 vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@179.254.166.6:443?sni=voucherportal.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=firefox&security=tls#🇩🇪[openproxylist.com] vless-DE
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@94.159.98.82:2053?flow=xtls-rprx-vision&fp=chrome&security=tls#🇩🇪[openproxylist.com] vless-DE
 vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?sni=rankbackoff.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=firefox&security=tls#🇩🇪[openproxylist.com] vless-DE
