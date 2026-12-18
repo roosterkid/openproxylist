@@ -1,4 +1,4 @@
-V2Ray Proxy list updated at 2026-12-18 17:00:02 GMT+7
+V2Ray Proxy list updated at 2026-12-18 18:00:02 GMT+7
 Website=https://openproxylist.com
 
 Support us:
@@ -26,7 +26,7 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇩🇪 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.153.62.108:19999#🇩🇪[openproxylist.com] ss-DE 130ms DE [Datacamp Limited]
 🏳 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.140.9:19999#🏳[openproxylist.com] ss- 98ms  []
 🏳 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@186.190.215.82:19999#🇨🇭[openproxylist.com] ss-CH 268ms  [GTHost]
-🇸🇬 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.142.209:19999#🇸🇬[openproxylist.com] ss-SG 3ms SG [Datacamp Limited]
+🇸🇬 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.142.209:19999#🇸🇬[openproxylist.com] ss-SG 30ms SG [Datacamp Limited]
 🇺🇸 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4W29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1VUyIsImFkZCI6IjY4LjY3LjE5OS4yMDQiLCJwb3J0IjoxMTM3MSwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9 100ms US [GTHost]
 🏳 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4W29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1VUyIsImFkZCI6IjM4LjkxLjEwMC40MiIsInBvcnQiOjExMzcxLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0= 100ms  [GTHost]
 🇺🇸 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4W29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1VUyIsImFkZCI6IjE2Ny44OC42My40NiIsInBvcnQiOjEyNzAsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ== 100ms US [GTHost]
@@ -111,7 +111,6 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇮🇸 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.133.192.254:19999#🏳[openproxylist.com] ss- 100ms IS []
 🇮🇱 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.176.255.9:19999#🏳[openproxylist.com] ss- 100ms IL []
 🇲🇾 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.3.33:19999#🇲🇾[openproxylist.com] ss-MY 100ms MY [Datacamp Limited]
-🇩🇪 vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@london1.herfeishoo20.com:443?path=%2F&amp;security=&amp;encryption=none&amp;type=ws#🇩🇪[openproxylist.com] vless-DE 163ms DE [Hetzner Online AG]
 🇹🇭 vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?type=ws&host=ds6fb3q8fg3nh.cloudfront.net&path=/put#🇹🇭[openproxylist.com] vless-TH 100ms TH [READYIDC CO]
 🇨🇿 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.16.130:19999#🇨🇿[openproxylist.com] ss-CZ 100ms CZ [Datacamp Limited]
 🇵🇱 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.95.224.9:19999#🇵🇱[openproxylist.com] ss-PL 77ms PL [Datacamp Limited]
@@ -160,3 +159,4 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇮🇹 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#🇮🇹[openproxylist.com] ss-IT 77ms IT [EUROPEAN-LEASE1]
 🇮🇹 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#🇮🇹[openproxylist.com] ss-IT 68ms IT [EUROPEAN-LEASE1]
 🇮🇹 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#🇮🇹[openproxylist.com] ss-IT 86ms IT [EUROPEAN-LEASE1]
+🇮🇹 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#🇮🇹[openproxylist.com] ss-IT 67ms IT [EUROPEAN-LEASE1]
