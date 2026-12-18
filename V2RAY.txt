@@ -1,4 +1,4 @@
-V2Ray Proxy list updated at 2026-12-19 01:00:02 GMT+7
+V2Ray Proxy list updated at 2026-12-19 02:00:05 GMT+7
 Website=https://openproxylist.com
 
 Support us:
@@ -141,7 +141,6 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#🇯🇵[openproxylist.com] ss-JP 100ms JP [Alibaba (US) Technology Co., Ltd.]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.30:5555#🇯🇵[openproxylist.com] ss-JP 100ms JP [Alibaba (US) Technology Co., Ltd.]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.19:5555#🇯🇵[openproxylist.com] ss-JP 100ms JP [Alibaba (US) Technology Co., Ltd.]
-🏳 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.139:5555#🇯🇵[openproxylist.com] ss-JP 100ms  [Alibaba (US) Technology Co., Ltd.]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.170:5555#🇯🇵[openproxylist.com] ss-JP 101ms JP [Alibaba (US) Technology Co., Ltd.]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.223:5555#🇯🇵[openproxylist.com] ss-JP 101ms JP [Alibaba (US) Technology Co., Ltd.]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.17.125:5555#🇯🇵[openproxylist.com] ss-JP 100ms JP [Alibaba Cloud LLC]
@@ -160,3 +159,4 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇮🇹 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#🇮🇹[openproxylist.com] ss-IT 100ms IT [EUROPEAN-LEASE1]
 🇮🇹 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#🇮🇹[openproxylist.com] ss-IT 82ms IT [EUROPEAN-LEASE1]
 🇮🇹 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVlXHVkODNjXHVkZGY5W29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1JVCIsImFkZCI6IjIwMi41MC4yNTMuNDIiLCJwb3J0IjoxMTM3MSwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9 83ms IT [EUROPEAN-LEASE1]
+🏳 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:2999#🇮🇹[openproxylist.com] ss-IT 101ms  [EUROPEAN-LEASE1]
