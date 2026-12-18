@@ -1,4 +1,4 @@
-V2Ray Proxy list updated at 2026-12-19 02:00:05 GMT+7
+V2Ray Proxy list updated at 2026-12-19 03:00:02 GMT+7
 Website=https://openproxylist.com
 
 Support us:
@@ -99,7 +99,7 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇨🇦 vmess://eyJhZGQiOiIxNzguOTMuMjEyLjY5IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6Ilx1ZDgzY1x1ZGRlOFx1ZDgzY1x1ZGRlNltvcGVucHJveHlsaXN0LmNvbV0gdm1lc3MtQ0EiLCJzY3kiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0= 100ms CA [GTHost]
 🇵🇹 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.231.233.146:19999#🇵🇹[openproxylist.com] ss-PT 100ms PT [oneprovider.com - Lisbon Infrastructure]
 🇳🇱 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.222.112.197:19999#🇳🇱[openproxylist.com] ss-NL 100ms NL [Datacamp Limited]
-🇫🇮 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@107.149.35.18:19999#🇫🇮[openproxylist.com] ss-FI 100ms FI [Datacamp Limited]
+🇫🇮 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@107.149.35.18:19999#🇫🇮[openproxylist.com] ss-FI 85ms FI [Datacamp Limited]
 🇨🇭 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.118:19999#🇨🇭[openproxylist.com] ss-CH 100ms CH [Datacamp Limited]
 🇨🇦 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.189:19999#🇨🇦[openproxylist.com] ss-CA 89ms CA [GTHost]
 🇩🇪 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.20.225:19999#🇩🇪[openproxylist.com] ss-DE 101ms DE [Datacamp Limited]
