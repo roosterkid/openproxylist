@@ -127,7 +127,6 @@ vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls&amp;
 vless://f0c9d84f-f740-4652-9ebb-d9dcca00c69f@23.175.24.62:443?security=reality&amp;encryption=none&amp;pbk=c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU&amp;headerType=none&amp;fp=safari&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=a63367d06006b716#🏳[openproxylist.com] vless-
 vless://08e8f802-15b1-4874-8ed5-724a869a359e@163.128.99.186:443?security=reality&amp;encryption=none&amp;pbk=PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00&amp;headerType=none&amp;fp=safari&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=52cec7b7cc6880ad#🏳[openproxylist.com] vless-
 vless://999ccd5a-7f5d-4cd2-8686-176bb0dc507b@163.128.98.245:443?security=reality&amp;encryption=none&amp;pbk=ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM&amp;headerType=none&amp;fp=safari&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=f85930b7b7fd1b57#🇸🇬[openproxylist.com] vless-SG
-vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&sid=3694f3a8e358a29d&type=tcp&headerType=none#🇸🇬[openproxylist.com] vless-SG
 vless://25b55b5a-e100-4b46-a77d-7ce4af6fb721@187.55.160.9:443?sni=alder-fen.cdn.cachefleet.com&type=grpc&serviceName=lqf494l6wg00q71y&fp=qq&security=tls#🇫🇮[openproxylist.com] vless-FI
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.60:5555#🇯🇵[openproxylist.com] ss-JP
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.245.25:5555#🇯🇵[openproxylist.com] ss-JP
@@ -148,3 +147,4 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.17.125:5555#🇯🇵[openproxylist.com] ss-J
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.94:5555#🇯🇵[openproxylist.com] ss-JP
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.10:6666#🇯🇵[openproxylist.com] ss-JP
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.18.249:5555#🇯🇵[openproxylist.com] ss-JP
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#🇯🇵[openproxylist.com] ss-JP
