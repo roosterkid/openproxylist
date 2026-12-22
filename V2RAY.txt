@@ -1,4 +1,4 @@
-V2Ray Proxy list updated at 2026-12-22 10:00:01 GMT+7
+V2Ray Proxy list updated at 2026-12-22 11:00:02 GMT+7
 Website=https://openproxylist.com
 
 Support us:
@@ -10,7 +10,7 @@ https://buymeacoffee.com/roosterkid
 
 Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 
-🏳 vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=qq&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&sid=7f1e29593aa94ad1&type=tcp&headerType=none#🏳[openproxylist.com] vless- 101ms  []
+🏳 vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=qq&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&sid=7f1e29593aa94ad1&type=tcp&headerType=none#🏳[openproxylist.com] vless- 100ms  []
 🏳 vless://adac6223-170c-4f1c-8f52-88e5b4020673@156.245.236.104:59317?&type=ws&headerType=none&path=%2Fadac6223#🏳[openproxylist.com] vless- 87ms  []
 🇨🇦 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU4XHVkODNjXHVkZGU2W29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1DQSIsImFkZCI6IjE3OC45My4yMTIuOCIsInBvcnQiOjEyNzAsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNuaSI6InhtZmhscHkuY29tIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0= 100ms CA [GTHost]
 🇮🇹 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVlXHVkODNjXHVkZGY5W29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1JVCIsImFkZCI6IjE4NS4xNjQuMTc1LjEzMyIsInBvcnQiOjExMzcxLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic25pIjoieG1maGxweS5jb20iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ== 80ms IT [Datacamp Limited]
@@ -139,7 +139,6 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇯🇵 vless://f0c9d84f-f740-4652-9ebb-d9dcca00c69f@23.175.24.62:443?security=reality&amp;encryption=none&amp;pbk=c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU&amp;headerType=none&amp;fp=safari&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=a63367d06006b716#🏳[openproxylist.com] vless- 69ms JP []
 🇸🇬 vless://08e8f802-15b1-4874-8ed5-724a869a359e@163.128.99.186:443?security=reality&amp;encryption=none&amp;pbk=PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00&amp;headerType=none&amp;fp=safari&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=52cec7b7cc6880ad#🏳[openproxylist.com] vless- 6ms SG []
 🇸🇬 vless://999ccd5a-7f5d-4cd2-8686-176bb0dc507b@163.128.98.245:443?security=reality&amp;encryption=none&amp;pbk=ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM&amp;headerType=none&amp;fp=safari&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=f85930b7b7fd1b57#🇸🇬[openproxylist.com] vless-SG 5ms SG [Cyberjet PTE LTD]
-🇸🇬 vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&sid=3694f3a8e358a29d&type=tcp&headerType=none#🇸🇬[openproxylist.com] vless-SG 3ms SG [FDCservers.net]
 🇫🇮 vless://25b55b5a-e100-4b46-a77d-7ce4af6fb721@187.55.160.9:443?sni=alder-fen.cdn.cachefleet.com&type=grpc&serviceName=lqf494l6wg00q71y&fp=qq&security=tls#🇫🇮[openproxylist.com] vless-FI 50ms FI [Telkom Internet LTD]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.60:5555#🇯🇵[openproxylist.com] ss-JP 64ms JP [Alibaba (US) Technology Co., Ltd.]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.245.25:5555#🇯🇵[openproxylist.com] ss-JP 100ms JP [Alibaba (US) Technology Co., Ltd.]
@@ -160,3 +159,4 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.94:5555#🇯🇵[openproxylist.com] ss-JP 100ms JP [Alibaba (US) Technology Co., Ltd.]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.10:6666#🇯🇵[openproxylist.com] ss-JP 472ms JP [Alibaba (US) Technology Co., Ltd.]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.18.249:5555#🇯🇵[openproxylist.com] ss-JP 101ms JP [Alibaba Cloud LLC]
+🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#🇯🇵[openproxylist.com] ss-JP 52ms JP [Alibaba (US) Technology Co., Ltd.]
