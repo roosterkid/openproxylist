@@ -1,4 +1,4 @@
-V2Ray Proxy list updated at 2026-12-23 18:00:01 GMT+7
+V2Ray Proxy list updated at 2026-12-23 19:00:02 GMT+7
 Website=https://openproxylist.com
 
 Support us:
@@ -11,7 +11,6 @@ https://buymeacoffee.com/roosterkid
 Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 
 🇲🇽 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.231.9:19999#🇲🇽[openproxylist.com] ss-MX 98ms MX [Datacamp Limited]
-🇩🇪 vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.102:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=anytype.io&fp=chrome&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&type=tcp&headerType=none#🇩🇪[openproxylist.com] vless-DE 101ms DE [DigitalOcean, LLC]
 🇿🇦 trojan://02bc16fa-86f3-4f12-8d83-132264bfd20d@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇿🇦[openproxylist.com] trojan-ZA 101ms ZA [The Constant Company, LLC]
 🇸🇪 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZmYzW29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy0iLCJhZGQiOiIxNTEuMjQ3Ljg4LjE1IiwicG9ydCI6MTEzNzEsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ== 90ms SE []
 🏳 trojan://8593e577-fcb1-482d-8f36-33ce460f6ed9@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇳🇱[openproxylist.com] trojan-NL 100ms  [HostHatch, LLC]
@@ -160,3 +159,4 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇬🇧 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?#🇬🇧[openproxylist.com] vless-GB 101ms GB [OVH SAS]
 🇮🇹 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@57.131.27.21:8388#🇮🇹[openproxylist.com] ss-IT 88ms IT [OVH SAS]
 🇫🇮 ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:40647#🇫🇮[openproxylist.com] ss-FI 92ms FI [NetCrafters OU]
+🇮🇹 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#🇮🇹[openproxylist.com] ss-IT 69ms IT [EUROPEAN-LEASE1]
