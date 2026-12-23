@@ -1,4 +1,4 @@
-SOCKS5 Proxy list updated at 2026-12-24 05:00:05 GMT+7
+SOCKS5 Proxy list updated at 2026-12-24 06:00:02 GMT+7
 Website=https://openproxylist.com
 
 Support us:
@@ -10,7 +10,9 @@ https://buymeacoffee.com/roosterkid
 
 Fromat: CountryFlag IP:PORT ResponseTime CountryCode [ISP]
 
-🇧🇬 31.211.142.115:8192 460ms BG [5KOM]
+🇧🇬 31.211.142.115:8192 144ms BG [5KOM]
 🇳🇱 178.62.230.185:7497 119ms NL [DigitalOcean, LLC]
 🇺🇦 185.151.86.86:3699 443ms UA [Omega Telecom]
 🇯🇵 132.226.7.23:30277 691ms JP [Oracle Corporation]
+🇻🇳 113.176.118.150:1080 169ms VN [VNPT]
+🇻🇳 113.160.188.21:1080 240ms VN [VietNam Post and Telecom Corporation]
