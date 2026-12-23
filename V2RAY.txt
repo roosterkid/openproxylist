@@ -1,4 +1,4 @@
-V2Ray Proxy list updated at 2026-12-23 09:00:01 GMT+7
+V2Ray Proxy list updated at 2026-12-23 10:00:02 GMT+7
 Website=https://openproxylist.com
 
 Support us:
@@ -137,7 +137,6 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇲🇾 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.3.33:19999#🇲🇾[openproxylist.com] ss-MY 100ms MY [Datacamp Limited]
 🇹🇭 vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?sni=aisplay.ais.co.th&type=ws&host=ds6fb3q8fg3nh.cloudfront.net&path=/put#🏳[openproxylist.com] vless- 93ms TH []
 🇨🇿 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.16.130:19999#🇨🇿[openproxylist.com] ss-CZ 100ms CZ [Datacamp Limited]
-🇹🇷 vmess://eyJhZGQiOiIxNjguMjIyLjY2LjE1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6ImNocm9tZSIsImhvc3QiOiJcLz9UZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoiXHVkODNjXHVkZGY5XHVkODNjXHVkZGY3W29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1UUiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ== 140ms TR [Datacamp Limited]
 🇵🇱 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.95.224.9:19999#🇵🇱[openproxylist.com] ss-PL 100ms PL [Datacamp Limited]
 🇭🇷 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVkXHVkODNjXHVkZGY3W29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1IUiIsImFkZCI6IjgyLjQ3LjE0Mi44IiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9 88ms HR [Datacamp Limited]
 🇭🇰 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.44.9:19999#🇭🇰[openproxylist.com] ss-HK 18ms HK [Datacamp Limited]
@@ -160,3 +159,4 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.30:5555#🇯🇵[openproxylist.com] ss-JP 100ms JP [Alibaba (US) Technology Co., Ltd.]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.19:5555#🇯🇵[openproxylist.com] ss-JP 29ms JP [Alibaba (US) Technology Co., Ltd.]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.170:5555#🇯🇵[openproxylist.com] ss-JP 100ms JP [Alibaba (US) Technology Co., Ltd.]
+🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.130.59:5555#🇯🇵[openproxylist.com] ss-JP 94ms JP [Alibaba (US) Technology Co., Ltd.]
