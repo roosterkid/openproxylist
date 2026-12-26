@@ -1,4 +1,4 @@
-V2Ray Proxy list updated at 2026-12-26 09:00:01 GMT+7
+V2Ray Proxy list updated at 2026-12-26 10:00:02 GMT+7
 Website=https://openproxylist.com
 
 Support us:
@@ -130,7 +130,6 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇵🇱 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.95.224.9:19999#🇵🇱[openproxylist.com] ss-PL 101ms PL [Datacamp Limited]
 🇭🇰 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.44.9:19999#🇭🇰[openproxylist.com] ss-HK 15ms HK [Datacamp Limited]
 🇻🇳 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@123.31.38.177:19999#🇻🇳[openproxylist.com] ss-VN 63ms VN [VietNam Post and Telecom Corporation]
-🇹🇼 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGY5XHVkODNjXHVkZGZjW29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1UVyIsImFkZCI6IjEzNi4xNzYuMjAwLjgiLCJwb3J0IjoxMjcwLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic25pIjoieG1maGxweS5jb20iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ== 64ms TW [GSL Networks Pty LTD]
 🇸🇪 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.159.13.9:19999#🇸🇪[openproxylist.com] ss-SE 72ms SE [Datacamp Limited]
 🇲🇩 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.196.73:19999#🇲🇩[openproxylist.com] ss-MD 63ms MD [GSL Networks Pty LTD]
 🇦🇺 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.209:19999#🇦🇺[openproxylist.com] ss-AU 38ms AU [Datacamp Limited]
@@ -160,3 +159,4 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#🇯🇵[openproxylist.com] ss-JP 100ms JP [Alibaba (US) Technology Co., Ltd.]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.90:5555#🇯🇵[openproxylist.com] ss-JP 60ms JP [Alibaba (US) Technology Co., Ltd.]
 🇯🇵 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.189:5555#🇯🇵[openproxylist.com] ss-JP 58ms JP [Alibaba (US) Technology Co., Ltd.]
+🇬🇧 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?#🇬🇧[openproxylist.com] vless-GB 100ms GB [OVH SAS]
