@@ -6,8 +6,7 @@ vless://E236E279-7C1B-4A20-9AD6-DA0E067D0495@prem-n1.go-cdn.dev:34038?allowInsec
 vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=qq&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&sid=7f1e29593aa94ad1&type=tcp&headerType=none#🇮🇹[openproxylist.com] vless-IT
 vless://cc762291-9400-426b-893d-c946555e8686@45.12.19.163:8443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=veylr.org&type=ws&headerType=none&host=veylr.org&path=%2Fapi%2Fv2%2Fevents#🇳🇱[openproxylist.com] vless-NL
 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVjXHVkODNjXHVkZGU3W29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1HQiIsImFkZCI6IjE0OS43LjE2LjI0MSIsInBvcnQiOjEyNzAsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwW29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1ISyIsImFkZCI6IjQ3Ljg2LjE5OC43NSIsInBvcnQiOiI4MCIsInR5cGUiOiJub25lIiwiaWQiOiJmMGQzOTg3Zi04NGY1LTQxN2QtOTVhZC0yYTJmM2RmMmEwMGMiLCJhaWQiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiXC9zcG4uaHRtbCIsImhvc3QiOiJyZWFsbmFtZS5jaGluYXRlbGVjb21oay5jb20iLCJ0bHMiOiIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==
-vless://9015df98-bede-40a9-a3ea-bd7b9973b48d@tool.toolfable.com:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=tool.toolfable.com&type=ws&headerType=none&host=tool.toolfable.com&path=%2F70079ed6b1a3#🇭🇰[openproxylist.com] vless-HK
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGYwXHVkODNjXHVkZGZmW29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1LWiIsImFkZCI6Ijg5LjQ0LjE5My41MiIsInBvcnQiOiI0NDMiLCJ0eXBlIjoibm9uZSIsImlkIjoiMzQ0MTcyMTAtZmRkNy00MTY4LWY5OWYtOWI2OGU4ODc0YTdkIiwiYWlkIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6IlwvNzc4OFwvc2VjcmV0IiwiaG9zdCI6IiIsInRscyI6InRscyIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.149:19999#🇫🇷[openproxylist.com] ss-FR
 vless://f4826dca-0f6a-4441-9a04-ec25b016eab5@sw3.abyssguard.online:8443?sni=sw3.abyssguard.online&flow=xtls-rprx-vision&fp=qq&security=tls#🇸🇪[openproxylist.com] vless-SE
 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhW29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1ERSIsImFkZCI6IjgyLjE1My42Mi4xNzEiLCJwb3J0IjoxMjcwLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=
@@ -68,7 +67,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.63:19999#🇨🇦[openproxylist.com] ss-CA
 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhW29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1ERSIsImFkZCI6IjY0LjIwNC4xNDcuNjIiLCJwb3J0IjoxMjcwLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.36.9:19999#🇳🇿[openproxylist.com] ss-NZ
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.106:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🇨🇦[openproxylist.com] vless-CA
 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhW29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1ERSIsImFkZCI6IjE1MS4yNDIuMzEuMTg4IiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.88.27:19999#🇸🇪[openproxylist.com] ss-SE
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.94.213.18:19999#🇨🇭[openproxylist.com] ss-CH
@@ -148,3 +146,5 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.223:5555#🇯🇵[openproxylist.com] ss-JP
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.17.125:5555#🇯🇵[openproxylist.com] ss-JP
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#🇯🇵[openproxylist.com] ss-JP
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.94:5555#🇯🇵[openproxylist.com] ss-JP
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.10:6666#🇯🇵[openproxylist.com] ss-JP
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.18.249:5555#🇯🇵[openproxylist.com] ss-JP
