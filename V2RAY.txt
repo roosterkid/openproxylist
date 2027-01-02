@@ -1,4 +1,4 @@
-V2Ray Proxy list updated at 2027-01-02 18:00:02 GMT+7
+V2Ray Proxy list updated at 2027-01-02 19:00:01 GMT+7
 Website=https://openproxylist.com
 
 Support us:
@@ -20,7 +20,6 @@ Fromat: CountryFlag CONFIG ResponseTime CountryCode [ISP]
 🇳🇱 vless://ad2a3c5f-689a-437a-beae-768e96757c3f@153.70.230.18:443?sni=media11139cff.juivert.ir&fp=firefox&security=tls#🇳🇱[openproxylist.com] vless-NL 100ms NL [Pipe Networks LLC]
 🇫🇷 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.99:19999#🇫🇷[openproxylist.com] ss-FR 64ms FR [GTHost]
 🇬🇧 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.111:19999#🇬🇧[openproxylist.com] ss-GB 67ms GB [GTHost]
-🇯🇵 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1W29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1KUCIsImFkZCI6IjguMjExLjE2My4xNDAiLCJwb3J0IjoiODAiLCJ0eXBlIjoibm9uZSIsImlkIjoiZjBkMzk4N2YtODRmNS00MTdkLTk1YWQtMmEyZjNkZjJhMDBjIiwiYWlkIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ilwvc3BuLmh0bWwiLCJob3N0IjoicmVhbG5hbWUuY2hpbmF0ZWxlY29taGsuY29tIiwidGxzIjoiIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0= 109ms JP [Alibaba Cloud (Singapore) Private Limited]
 🇭🇰 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwW29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1ISyIsImFkZCI6IjQ3Ljg2LjE5OC43NSIsInBvcnQiOjgwLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwidGxzIjoiIiwiaWQiOiJmMGQzOTg3Zi04NGY1LTQxN2QtOTVhZC0yYTJmM2RmMmEwMGMiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJob3N0IjoicmVhbG5hbWUuY2hpbmF0ZWxlY29taGsuY29tIiwicGF0aCI6Ilwvc3BuLmh0bWwifQ== 578ms HK [Alibaba Cloud LLC]
 🇬🇧 vless://69d4ab17-6127-4dd2-a5da-b583f29c1993@201.24.113.15:7443?&security=tls&fp=chrome&sni=rockdash113.argonaft2.online&type=ws&headerType=none&host=rockdash113.argonaft2.online&path=%2Fapi#🇬🇧[openproxylist.com] vless-GB 328ms GB [OVH SAS]
 🇸🇪 vless://f4826dca-0f6a-4441-9a04-ec25b016eab5@sw3.abyssguard.online:8443?sni=sw3.abyssguard.online&flow=xtls-rprx-vision&fp=qq&security=tls#🇸🇪[openproxylist.com] vless-SE 101ms SE [Play2go International Limited]
